@@ -1,0 +1,17 @@
+{
+    "muthiasyifa@gmail.com": {
+        "nama": "Muthia Syifa Faradhia",
+        "password": "8848110eebbd2747214e193cf91aac11c05918573c753c4b1ac9d40fc74b5fb0",
+        "role": "Konsumen"
+    },
+    "muthiasyifa100207@gmail.com": {
+        "nama": "syifa",
+        "password": "8848110eebbd2747214e193cf91aac11c05918573c753c4b1ac9d40fc74b5fb0",
+        "role": "KONSUMEN"
+    },
+    "akbar@gmail.com": {
+        "nama": "akbar",
+        "password": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+        "role": "PRODUSEN"
+    }
+}
